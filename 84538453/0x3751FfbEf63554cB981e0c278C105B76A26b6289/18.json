@@ -1,0 +1,168 @@
+{
+  "schema": "leash.rationale/v1",
+  "chainId": 84538453,
+  "vault": "0x3751FfbEf63554cB981e0c278C105B76A26b6289",
+  "epoch": 18,
+  "agent": "0x447406ff8B4f98e4328974e26be1B92606D07f3d",
+  "builderCode": "bc_dm1hqi1l",
+  "createdAt": "2026-11-30T04:46:20.655Z",
+  "profile": {
+    "id": "momentum",
+    "name": "Momentum Hunter",
+    "style": "Aggressive. Concentrate in the strongest recent performers among the ten names and rotate out of laggards quickly, within the caps."
+  },
+  "mandate": {
+    "caps": {
+      "AAPL": "25.0%",
+      "MSFT": "25.0%",
+      "NVDA": "20.0%",
+      "GOOGL": "20.0%",
+      "TSLA": "15.0%"
+    },
+    "minCash": "10.0%",
+    "maxTurnoverPerWindow": "35% per 24h",
+    "maxSlippage": "0.4%",
+    "maxOracleAge": "26.0h",
+    "cooldown": "4h",
+    "expiry": "2027-02-18T15:59:29.000Z"
+  },
+  "market": {
+    "asOf": "2026-11-30T04:43:53.000Z",
+    "source": "Base mainnet Chainlink tokenized-equity feeds (total-return) + Coinbase Tokenized Stocks API",
+    "signals": [
+      {
+        "ticker": "AAPL",
+        "price": 358.7946,
+        "oracleAgeHours": 3.73,
+        "ret1d": 0.010450953190703327,
+        "ret5d": 0.049992917385907054,
+        "ret20d": 0.04056330813090181,
+        "vol20d": 0.3070617496431611,
+        "maxDrawdown20d": -0.04394996583973898,
+        "onchainSupply": 5829.25812133,
+        "supplyChange7d": -0.012194760439950714,
+        "multiplier": 1.0005003893019802
+      },
+      {
+        "ticker": "GOOGL",
+        "price": 279.6057,
+        "oracleAgeHours": 0.55,
+        "ret1d": 0.019159103588256565,
+        "ret5d": 0.05595340782262159,
+        "ret20d": -0.0065738171995003425,
+        "vol20d": 0.39708575565499565,
+        "maxDrawdown20d": -0.11733958031951508,
+        "onchainSupply": 38322.89698641,
+        "supplyChange7d": 0.04742994547640422,
+        "multiplier": 1.000377118676784
+      },
+      {
+        "ticker": "MSFT",
+        "price": 496.2887,
+        "oracleAgeHours": 3.72,
+        "ret1d": 0.011123455623037737,
+        "ret5d": 0.02988287664055056,
+        "ret20d": -0.049117667562693645,
+        "vol20d": 0.4076830461335895,
+        "maxDrawdown20d": -0.134473772326415,
+        "onchainSupply": 2596.00153801,
+        "supplyChange7d": -0.06474237020286333,
+        "multiplier": 1
+      },
+      {
+        "ticker": "NVDA",
+        "price": 150.4214,
+        "oracleAgeHours": 1.34,
+        "ret1d": -0.007319227987606092,
+        "ret5d": 0.1968594705593436,
+        "ret20d": -0.26428994607134504,
+        "vol20d": 1.2634021053103586,
+        "maxDrawdown20d": -0.3923102972781467,
+        "onchainSupply": 73226.70910249,
+        "supplyChange7d": 0.1046345244567739,
+        "multiplier": 1.0005379395763696
+      },
+      {
+        "ticker": "TSLA",
+        "price": 407.1879,
+        "oracleAgeHours": 0.48,
+        "ret1d": 0.06642556493157858,
+        "ret5d": 0.18003856200276336,
+        "ret20d": 0.01936715084702345,
+        "vol20d": 0.7575074412411819,
+        "maxDrawdown20d": -0.14617916790933505,
+        "onchainSupply": 6349.40192677,
+        "supplyChange7d": -0.011926166892231138,
+        "multiplier": 1
+      }
+    ]
+  },
+  "decision": {
+    "source": "llm:gpt-6-luna-classic",
+    "summary": "Concentrate in strong 5-day momentum: raise NVDA to its cap and TSLA modestly; retain AAPL and GOOGL at baseline. Leave at least 10% in cash.",
+    "perAsset": {
+      "AAPL": "Hold baseline; positive 5-day and 20-day returns support its weight.",
+      "GOOGL": "Hold baseline; strong 5-day momentum, tempered by negative 20-day return and elevated volatility.",
+      "NVDA": "Raise to cap on strong 5-day momentum and positive supply; sharp drawdown and volatility argue against exceeding cap.",
+      "TSLA": "Raise modestly for strong 5-day momentum; remain at cap discipline given high volatility."
+    },
+    "risks": [
+      "NVDA has very high volatility and a steep 20-day drawdown.",
+      "TSLA volatility is elevated.",
+      "Targets total 79.4%, leaving 20.6% cash."
+    ],
+    "current": {
+      "AAPL": "24.0%",
+      "MSFT": "0.0%",
+      "NVDA": "15.1%",
+      "GOOGL": "17.5%",
+      "TSLA": "12.3%"
+    },
+    "baseline": {
+      "AAPL": "24.7%",
+      "TSLA": "14.7%",
+      "GOOGL": "19.7%"
+    },
+    "proposed": {
+      "AAPL": "24.7%",
+      "GOOGL": "19.7%",
+      "NVDA": "20.0%",
+      "TSLA": "15.0%"
+    },
+    "final": {
+      "AAPL": "24.7%",
+      "GOOGL": "19.7%",
+      "NVDA": "19.7%",
+      "TSLA": "14.7%"
+    },
+    "frozen": []
+  },
+  "leashCorrections": [
+    "NVDA: 20.0% exceeds cap 20.0%, clipped",
+    "TSLA: 15.0% exceeds cap 15.0%, clipped"
+  ],
+  "trades": [
+    {
+      "ticker": "NVDA",
+      "side": "buy",
+      "amountIn": "237410625",
+      "minAmountOut": "157199046",
+      "notionalUsd": 237.410625
+    },
+    {
+      "ticker": "GOOGL",
+      "side": "buy",
+      "amountIn": "113160583",
+      "minAmountOut": "40309598",
+      "notionalUsd": 113.160583
+    },
+    {
+      "ticker": "TSLA",
+      "side": "buy",
+      "amountIn": "125416237",
+      "minAmountOut": "30677374",
+      "notionalUsd": 125.416237
+    }
+  ],
+  "disclaimer": "Testnet demonstration on mirrored prices. Not investment advice. Not available to US persons."
+}
