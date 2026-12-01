@@ -1,0 +1,153 @@
+{
+  "schema": "leash.rationale/v1",
+  "chainId": 84538453,
+  "vault": "0x3751FfbEf63554cB981e0c278C105B76A26b6289",
+  "epoch": 22,
+  "agent": "0x447406ff8B4f98e4328974e26be1B92606D07f3d",
+  "builderCode": "bc_dm1hqi1l",
+  "createdAt": "2026-12-01T15:50:13.025Z",
+  "profile": {
+    "id": "momentum",
+    "name": "Momentum Hunter",
+    "style": "Aggressive. Concentrate in the strongest recent performers among the ten names and rotate out of laggards quickly, within the caps."
+  },
+  "mandate": {
+    "caps": {
+      "AAPL": "25.0%",
+      "MSFT": "25.0%",
+      "NVDA": "20.0%",
+      "GOOGL": "20.0%",
+      "TSLA": "15.0%"
+    },
+    "minCash": "10.0%",
+    "maxTurnoverPerWindow": "35% per 24h",
+    "maxSlippage": "0.4%",
+    "maxOracleAge": "26.0h",
+    "cooldown": "4h",
+    "expiry": "2027-02-18T15:59:29.000Z"
+  },
+  "market": {
+    "asOf": "2026-12-01T15:49:14.000Z",
+    "source": "Base mainnet Chainlink tokenized-equity feeds (total-return) + Coinbase Tokenized Stocks API",
+    "signals": [
+      {
+        "ticker": "AAPL",
+        "price": 350.8375,
+        "oracleAgeHours": 1.27,
+        "ret1d": -0.02090607412624479,
+        "ret5d": 0.0009905371020881848,
+        "ret20d": 0.03770589595358631,
+        "vol20d": 0.29966706344307825,
+        "maxDrawdown20d": -0.04394996583973898,
+        "onchainSupply": 6207.06906869,
+        "supplyChange7d": 0.06280831888282079,
+        "multiplier": 1.0005003893019802
+      },
+      {
+        "ticker": "GOOGL",
+        "price": 296.992,
+        "oracleAgeHours": 0.4,
+        "ret1d": 0.07594455018194002,
+        "ret5d": 0.05283876012857491,
+        "ret20d": 0.0642209563219811,
+        "vol20d": 0.4642747104831507,
+        "maxDrawdown20d": -0.11733958031951508,
+        "onchainSupply": 37371.25586815,
+        "supplyChange7d": 0.012019052062687496,
+        "multiplier": 1.000377118676784
+      },
+      {
+        "ticker": "MSFT",
+        "price": 478.6533,
+        "oracleAgeHours": 0.55,
+        "ret1d": -0.032828147100424254,
+        "ret5d": -0.02893328464339695,
+        "ret20d": -0.055662547274496266,
+        "vol20d": 0.3993275309775317,
+        "maxDrawdown20d": -0.1402844674881759,
+        "onchainSupply": 2638.13164163,
+        "supplyChange7d": 0.0660581674245686,
+        "multiplier": 1
+      },
+      {
+        "ticker": "NVDA",
+        "price": 158.6701,
+        "oracleAgeHours": 0.11,
+        "ret1d": 0.06054781280325239,
+        "ret5d": -0.03554547694487231,
+        "ret20d": -0.2176766069639705,
+        "vol20d": 1.2703367079661636,
+        "maxDrawdown20d": -0.3923102972781467,
+        "onchainSupply": 71643.56074106,
+        "supplyChange7d": 0.03663098979571733,
+        "multiplier": 1.0005379395763696
+      },
+      {
+        "ticker": "TSLA",
+        "price": 418.7105,
+        "oracleAgeHours": 0.33,
+        "ret1d": 0.04998658398052047,
+        "ret5d": 0.08847575624911563,
+        "ret20d": 0.040636494681379975,
+        "vol20d": 0.7705397084405088,
+        "maxDrawdown20d": -0.14617916790933505,
+        "onchainSupply": 6371.837308,
+        "supplyChange7d": 0.029530823575627974,
+        "multiplier": 1
+      }
+    ]
+  },
+  "decision": {
+    "source": "llm:gpt-6-luna-classic",
+    "summary": "Favor GOOGL and TSLA on strong short-term momentum; trim AAPL modestly. Exit lagging MSFT and NVDA. Leaves 43% in cash, above the 10% minimum.",
+    "perAsset": {
+      "AAPL": "Trim slightly; mixed momentum and negative 1-day return.",
+      "GOOGL": "Increase to cap; strongest balanced recent momentum.",
+      "MSFT": "Exit; negative 1-day, 5-day, and 20-day returns.",
+      "NVDA": "Exit; sharp 20-day decline and elevated volatility.",
+      "TSLA": "Hold at cap; strongest 5-day return."
+    },
+    "risks": [
+      "TSLA volatility is elevated.",
+      "GOOGL drawdown and volatility are high.",
+      "Momentum may reverse quickly."
+    ],
+    "current": {
+      "AAPL": "24.4%",
+      "MSFT": "0.0%",
+      "NVDA": "0.0%",
+      "GOOGL": "19.3%",
+      "TSLA": "15.0%"
+    },
+    "baseline": {
+      "GOOGL": "19.7%",
+      "TSLA": "14.7%",
+      "AAPL": "24.7%"
+    },
+    "proposed": {
+      "AAPL": "22.0%",
+      "GOOGL": "20.0%",
+      "TSLA": "15.0%"
+    },
+    "final": {
+      "AAPL": "22.6%",
+      "GOOGL": "19.7%",
+      "TSLA": "14.7%"
+    },
+    "frozen": []
+  },
+  "leashCorrections": [
+    "GOOGL: 20.0% exceeds cap 20.0%, clipped",
+    "TSLA: 15.0% exceeds cap 15.0%, clipped"
+  ],
+  "trades": [
+    {
+      "ticker": "AAPL",
+      "side": "sell",
+      "amountIn": "27212731",
+      "minAmountOut": "95090566",
+      "notionalUsd": 95.472456
+    }
+  ],
+  "disclaimer": "Testnet demonstration on mirrored prices. Not investment advice. Not available to US persons."
+}
