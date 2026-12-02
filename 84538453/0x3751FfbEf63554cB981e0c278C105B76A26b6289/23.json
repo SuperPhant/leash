@@ -5,7 +5,7 @@
   "epoch": 23,
   "agent": "0x447406ff8B4f98e4328974e26be1B92606D07f3d",
   "builderCode": "bc_dm1hqi1l",
-  "createdAt": "2026-12-01T21:54:36.925Z",
+  "createdAt": "2026-12-02T03:55:48.127Z",
   "profile": {
     "id": "momentum",
     "name": "Momentum Hunter",
@@ -27,89 +27,90 @@
     "expiry": "2027-02-18T15:59:29.000Z"
   },
   "market": {
-    "asOf": "2026-12-01T21:52:09.000Z",
+    "asOf": "2026-12-02T03:53:19.000Z",
     "source": "Base mainnet Chainlink tokenized-equity feeds (total-return) + Coinbase Tokenized Stocks API",
     "signals": [
       {
         "ticker": "AAPL",
-        "price": 350.8375,
-        "oracleAgeHours": 7.32,
-        "ret1d": -0.011437222141000847,
-        "ret5d": -0.0050871742548348475,
-        "ret20d": 0.06093492619873331,
+        "price": 352.6064,
+        "oracleAgeHours": 5.01,
+        "ret1d": -0.006452995184657362,
+        "ret5d": -0.00007093104160083019,
+        "ret20d": 0.06628404572510127,
         "vol20d": 0.2903373874767531,
         "maxDrawdown20d": -0.04394996583973898,
-        "onchainSupply": 6265.04006062,
-        "supplyChange7d": 0.07273442922495965,
+        "onchainSupply": 6258.0435616,
+        "supplyChange7d": 0.07153645039159673,
         "multiplier": 1.0005003893019802
       },
       {
         "ticker": "GOOGL",
-        "price": 298.5425,
-        "oracleAgeHours": 0.27,
-        "ret1d": 0.010804769006599324,
-        "ret5d": 0.07033816003792936,
-        "ret20d": 0.06706379571461096,
+        "price": 293.9746,
+        "oracleAgeHours": 0.53,
+        "ret1d": -0.004661415071360975,
+        "ret5d": 0.05396106377127752,
+        "ret20d": 0.05073680004395498,
         "vol20d": 0.4666300758434972,
         "maxDrawdown20d": -0.11733958031951508,
-        "onchainSupply": 37094.36029064,
-        "supplyChange7d": 0.0045206794936552,
+        "onchainSupply": 37079.3659453,
+        "supplyChange7d": -0.03204480069989257,
         "multiplier": 1.000377118676784
       },
       {
         "ticker": "MSFT",
         "price": 476.237,
-        "oracleAgeHours": 3.66,
+        "oracleAgeHours": 9.68,
         "ret1d": -0.02115091130511626,
         "ret5d": -0.03774953525898628,
         "ret20d": -0.08963480551607472,
         "vol20d": 0.3841396273665083,
         "maxDrawdown20d": -0.1446245052774966,
-        "onchainSupply": 2638.03531999,
-        "supplyChange7d": 0.0660192442452241,
+        "onchainSupply": 2637.03531999,
+        "supplyChange7d": 0.018269105857557255,
         "multiplier": 1
       },
       {
         "ticker": "NVDA",
-        "price": 156.5434,
-        "oracleAgeHours": 0.43,
-        "ret1d": 0.02339207108530239,
-        "ret5d": 0.007522973012759948,
-        "ret20d": -0.24307950942162293,
+        "price": 153.1868,
+        "oracleAgeHours": 0.61,
+        "ret1d": 0.0014482169111016407,
+        "ret5d": -0.014080611597293347,
+        "ret20d": -0.2593096066991031,
         "vol20d": 1.2720924824969317,
         "maxDrawdown20d": -0.3923102972781467,
-        "onchainSupply": 71628.56880581,
-        "supplyChange7d": 0.03641406723468865,
+        "onchainSupply": 71388.69784211,
+        "supplyChange7d": 0.007063690178563675,
         "multiplier": 1.0005379395763696
       },
       {
         "ticker": "TSLA",
-        "price": 423.9396,
-        "oracleAgeHours": 1.09,
-        "ret1d": 0.021386090786218004,
-        "ret5d": 0.10038791607048414,
-        "ret20d": 0.06543246953566029,
+        "price": 417.5697,
+        "oracleAgeHours": 0.28,
+        "ret1d": 0.006039261774718474,
+        "ret5d": 0.08385404572841337,
+        "ret20d": 0.04942382199212747,
         "vol20d": 0.7720116263928972,
         "maxDrawdown20d": -0.1366169582468123,
-        "onchainSupply": 6374.82595355,
-        "supplyChange7d": 0.030013714548158488,
+        "onchainSupply": 6296.82595355,
+        "supplyChange7d": -0.014492487262423026,
         "multiplier": 1
       }
     ]
   },
   "decision": {
     "source": "llm:gpt-6-luna-classic",
-    "summary": "Concentrate in the strongest recent performers, raising AAPL and GOOGL to their caps. Keep TSLA at its cap. Exit lagging MSFT and NVDA; retain at least 10% cash.",
+    "summary": "Concentrated in positive recent performers, moving AAPL and GOOGL to caps; retain TSLA at cap. Leave lagging MSFT and sharply weak NVDA at zero, with 40% cash.",
     "perAsset": {
-      "AAPL": "Positive 20-day momentum; raise to cap.",
-      "GOOGL": "Strong 5-day and positive 20-day momentum; raise to cap.",
-      "MSFT": "Negative 5-day and 20-day momentum; exit.",
-      "NVDA": "Sharp 20-day decline and high volatility; avoid.",
-      "TSLA": "Strong 5-day momentum; retain at cap."
+      "AAPL": "Raise toward cap; strongest 20-day return with moderate volatility.",
+      "GOOGL": "Raise to cap; positive 5-day and 20-day momentum.",
+      "MSFT": "Remain at zero; weak across 1-, 5-, and 20-day periods.",
+      "NVDA": "Remain at zero; severe 20-day drawdown and high volatility.",
+      "TSLA": "Hold at cap; strongest 5-day momentum, despite elevated volatility."
     },
     "risks": [
-      "Concentration at name caps.",
-      "TSLA and NVDA have elevated volatility."
+      "40% cash remains uninvested.",
+      "TSLA volatility is elevated.",
+      "Momentum may reverse quickly."
     ],
     "current": {
       "AAPL": "22.6%",
@@ -119,8 +120,8 @@
       "TSLA": "15.0%"
     },
     "baseline": {
-      "GOOGL": "19.7%",
       "AAPL": "24.7%",
+      "GOOGL": "19.7%",
       "TSLA": "14.7%"
     },
     "proposed": {
