@@ -118,8 +118,10 @@ late here), once per chain (Base Sepolia, then Base Vibenet). Each cycle:
 2. builds signals only from onchain and issuer data: 1/5/20-day total returns, 20-day volatility and drawdown from
    Chainlink round history (cached daily closes), 7-day change in onchain supply (net creations) from the Coinbase API;
 3. computes a rules baseline (inverse volatility with a momentum tilt, by profile) and asks an LLM to review it and
-   explain itself. By default this is the open-weight `gpt-oss-20b` through Pollinations' free OpenAI-compatible API;
-   any OpenAI-compatible endpoint can be configured, and the agent falls back to the rules if the model is unavailable;
+   explain itself. By default this is Pollinations' free OpenAI-compatible API, which served the open-weight
+   `gpt-oss-20b` until 27 November 2026 and since then a model it reports as `gpt-6-luna-classic` (each rationale
+   records which model answered, in `decision.source`); any OpenAI-compatible endpoint can be configured, and the agent
+   falls back to the rules if the model is unavailable;
 4. clips the proposal to the mandate, plans trades that fit the remaining turnover budget and the cash floor,
    simulates `rebalance()` and only then sends it;
 5. publishes a rationale document (signals, model output, every leash correction, trades) to the `notes` branch. Its

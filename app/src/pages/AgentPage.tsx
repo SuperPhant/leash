@@ -66,7 +66,7 @@ export function AgentPage() {
             </li>
             <li>
               <span>Model</span>
-              <b>open-weight gpt-oss-20b via Pollinations (free), rules fallback</b>
+              <b>Pollinations (free): gpt-oss-20b until 27 Nov, gpt-6-luna-classic since; rules fallback</b>
             </li>
             <li>
               <span>Data</span>
