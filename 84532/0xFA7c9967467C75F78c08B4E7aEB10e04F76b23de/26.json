@@ -1,0 +1,182 @@
+{
+  "schema": "leash.rationale/v1",
+  "chainId": 84532,
+  "vault": "0xFA7c9967467C75F78c08B4E7aEB10e04F76b23de",
+  "epoch": 26,
+  "agent": "0x447406ff8B4f98e4328974e26be1B92606D07f3d",
+  "builderCode": "bc_dm1hqi1l",
+  "createdAt": "2026-12-09T19:23:42.023Z",
+  "profile": {
+    "id": "steady",
+    "name": "Steady Megacaps",
+    "style": "Capital preservation. Hold a diversified core of the six largest US megacaps, prefer lower volatility, trade rarely and only when weights drift or risk rises."
+  },
+  "mandate": {
+    "caps": {
+      "AAPL": "20.0%",
+      "MSFT": "20.0%",
+      "GOOGL": "20.0%",
+      "AMZN": "20.0%",
+      "META": "20.0%",
+      "NVDA": "20.0%"
+    },
+    "minCash": "20.0%",
+    "maxTurnoverPerWindow": "25% per 24h",
+    "maxSlippage": "0.3%",
+    "maxOracleAge": "26.0h",
+    "cooldown": "6h",
+    "expiry": "2027-11-20T20:58:47.000Z"
+  },
+  "market": {
+    "asOf": "2026-12-09T19:23:32.000Z",
+    "source": "Base mainnet Chainlink tokenized-equity feeds (total-return) + Coinbase Tokenized Stocks API",
+    "signals": [
+      {
+        "ticker": "AAPL",
+        "price": 349.2799,
+        "oracleAgeHours": 0.17,
+        "ret1d": 0.004041415312103114,
+        "ret5d": -0.004439674106231473,
+        "ret20d": 0.0021773823958959326,
+        "vol20d": 0.2015898556239286,
+        "maxDrawdown20d": -0.04394996583973898,
+        "onchainSupply": 6079.13308643,
+        "supplyChange7d": -0.028278487101574767,
+        "multiplier": 1.0005003893019802
+      },
+      {
+        "ticker": "AMZN",
+        "price": 256.0888,
+        "oracleAgeHours": 0.28,
+        "ret1d": 0.006954523743357699,
+        "ret5d": -0.02350125070542841,
+        "ret20d": -0.05662436454726283,
+        "vol20d": 0.3785939167080952,
+        "maxDrawdown20d": -0.09904774184041842,
+        "onchainSupply": 10874.50295316,
+        "supplyChange7d": 0.2575309903983556,
+        "multiplier": 1
+      },
+      {
+        "ticker": "GOOGL",
+        "price": 279.1802,
+        "oracleAgeHours": 0.07,
+        "ret1d": -0.029793922265682227,
+        "ret5d": -0.06979844799614698,
+        "ret20d": -0.025644158905152925,
+        "vol20d": 0.4660472076665452,
+        "maxDrawdown20d": -0.11733958031951508,
+        "onchainSupply": 38614.7869094,
+        "supplyChange7d": 0.0428991635176561,
+        "multiplier": 1.000377118676784
+      },
+      {
+        "ticker": "META",
+        "price": 642.9217,
+        "oracleAgeHours": 0.2,
+        "ret1d": -0.015657556870969813,
+        "ret5d": -0.008777413860912242,
+        "ret20d": -0.0017077767688112866,
+        "vol20d": 0.48738288644253414,
+        "maxDrawdown20d": -0.12994635917585373,
+        "onchainSupply": 9261.43717717,
+        "supplyChange7d": 0.007394243294737368,
+        "multiplier": 1.0003137922895982
+      },
+      {
+        "ticker": "MSFT",
+        "price": 454.5125,
+        "oracleAgeHours": 0.08,
+        "ret1d": -0.006768430221555599,
+        "ret5d": -0.045616993219762536,
+        "ret20d": -0.14890798253670878,
+        "vol20d": 0.32440169887511777,
+        "maxDrawdown20d": -0.15715033392037403,
+        "onchainSupply": 2692.63813859,
+        "supplyChange7d": -0.027559276741493055,
+        "multiplier": 1
+      },
+      {
+        "ticker": "NVDA",
+        "price": 130.9529,
+        "oracleAgeHours": 0.28,
+        "ret1d": 0.002586083421254548,
+        "ret5d": -0.16438155009661148,
+        "ret20d": -0.2246504092346815,
+        "vol20d": 1.24567084131713,
+        "maxDrawdown20d": -0.27534037152744195,
+        "onchainSupply": 99604.5194336,
+        "supplyChange7d": 0.3587560691337395,
+        "multiplier": 1.0005379395763696
+      }
+    ]
+  },
+  "decision": {
+    "source": "llm:gpt-6-luna-classic",
+    "summary": "Keep a diversified megacap core and at least 28.3% cash. Trim names with elevated volatility or deteriorating momentum; avoid adding to NVDA amid sharp losses and high volatility.",
+    "perAsset": {
+      "AAPL": "Near baseline; stable returns and lowest volatility support maintaining the core.",
+      "AMZN": "Slight trim for negative 20-day momentum and elevated volatility.",
+      "GOOGL": "Trim modestly for sharp recent weakness and high volatility.",
+      "META": "Small trim for high volatility and elevated drawdown.",
+      "MSFT": "Reduce materially for pronounced 20-day decline and deep drawdown.",
+      "NVDA": "Trim for extreme volatility and steep recent losses."
+    },
+    "risks": [
+      "Megacap concentration remains high.",
+      "Recent declines may persist.",
+      "Cash allocation provides a substantial buffer."
+    ],
+    "current": {
+      "AAPL": "20.0%",
+      "MSFT": "15.2%",
+      "GOOGL": "11.9%",
+      "AMZN": "15.0%",
+      "META": "12.3%",
+      "NVDA": "3.5%"
+    },
+    "baseline": {
+      "AAPL": "19.7%",
+      "MSFT": "15.0%",
+      "GOOGL": "12.2%",
+      "AMZN": "15.0%",
+      "META": "12.6%",
+      "NVDA": "3.5%"
+    },
+    "proposed": {
+      "AAPL": "19.7%",
+      "AMZN": "14.5%",
+      "GOOGL": "11.5%",
+      "META": "12.0%",
+      "MSFT": "12.0%",
+      "NVDA": "2.0%"
+    },
+    "final": {
+      "AAPL": "19.7%",
+      "AMZN": "14.5%",
+      "GOOGL": "11.5%",
+      "META": "12.0%",
+      "MSFT": "12.0%",
+      "NVDA": "2.0%"
+    },
+    "frozen": []
+  },
+  "leashCorrections": [],
+  "trades": [
+    {
+      "ticker": "MSFT",
+      "side": "sell",
+      "amountIn": "707719372",
+      "minAmountOut": "3207022990",
+      "notionalUsd": 3216.67301
+    },
+    {
+      "ticker": "NVDA",
+      "side": "sell",
+      "amountIn": "1151575213",
+      "minAmountOut": "1503497152",
+      "notionalUsd": 1508.021216
+    }
+  ],
+  "disclaimer": "Testnet demonstration on mirrored prices. Not investment advice. Not available to US persons."
+}
