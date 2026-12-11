@@ -1,0 +1,272 @@
+{
+  "schema": "leash.rationale/v1",
+  "chainId": 84532,
+  "vault": "0x705b1B7Ed27e9cbFee45cc0Ecc824C2E9B1E4518",
+  "epoch": 58,
+  "agent": "0x447406ff8B4f98e4328974e26be1B92606D07f3d",
+  "builderCode": "bc_dm1hqi1l",
+  "createdAt": "2026-12-11T04:31:24.032Z",
+  "profile": {
+    "id": "momentum",
+    "name": "Momentum Hunter",
+    "style": "Aggressive. Concentrate in the strongest recent performers among the ten names and rotate out of laggards quickly, within the caps."
+  },
+  "mandate": {
+    "caps": {
+      "AAPL": "30.0%",
+      "AMZN": "30.0%",
+      "GOOGL": "30.0%",
+      "META": "30.0%",
+      "MSFT": "30.0%",
+      "MSTR": "30.0%",
+      "NVDA": "30.0%",
+      "SNDK": "30.0%",
+      "SPCX": "30.0%",
+      "TSLA": "30.0%"
+    },
+    "minCash": "5.0%",
+    "maxTurnoverPerWindow": "60% per 24h",
+    "maxSlippage": "0.5%",
+    "maxOracleAge": "26.0h",
+    "cooldown": "2h",
+    "expiry": "2027-11-20T20:58:47.000Z"
+  },
+  "market": {
+    "asOf": "2026-12-11T04:29:40.000Z",
+    "source": "Base mainnet Chainlink tokenized-equity feeds (total-return) + Coinbase Tokenized Stocks API",
+    "signals": [
+      {
+        "ticker": "AAPL",
+        "price": 341.4733,
+        "oracleAgeHours": 7.51,
+        "ret1d": -0.027309517390356253,
+        "ret5d": -0.013908255593115482,
+        "ret20d": -0.03701837532430907,
+        "vol20d": 0.21798770608551057,
+        "maxDrawdown20d": -0.04703901583506187,
+        "onchainSupply": 6436.95403657,
+        "supplyChange7d": 0.01641368800070686,
+        "multiplier": 1.0005003893019802
+      },
+      {
+        "ticker": "AMZN",
+        "price": 249.435,
+        "oracleAgeHours": 4.93,
+        "ret1d": -0.03080662176260418,
+        "ret5d": -0.03516100957354207,
+        "ret20d": -0.07085591999456153,
+        "vol20d": 0.3877307666946192,
+        "maxDrawdown20d": -0.08896870724986428,
+        "onchainSupply": 11977.50295316,
+        "supplyChange7d": 0.18185400986294464,
+        "multiplier": 1
+      },
+      {
+        "ticker": "GOOGL",
+        "price": 269.6076,
+        "oracleAgeHours": 4.43,
+        "ret1d": -0.04471993549747877,
+        "ret5d": -0.07497670332277573,
+        "ret20d": -0.10127968920881092,
+        "vol20d": 0.46379624112442425,
+        "maxDrawdown20d": -0.11733958031951508,
+        "onchainSupply": 40873.93494192,
+        "supplyChange7d": 0.08206233031123245,
+        "multiplier": 1.000377118676784
+      },
+      {
+        "ticker": "META",
+        "price": 640.5409,
+        "oracleAgeHours": 4.51,
+        "ret1d": -0.013710994417033162,
+        "ret5d": 0.019876555320330613,
+        "ret20d": 0.03080925865474282,
+        "vol20d": 0.48448331295445934,
+        "maxDrawdown20d": -0.12748222842646018,
+        "onchainSupply": 9721.2928779,
+        "supplyChange7d": 0.014289672868090575,
+        "multiplier": 1.0003137922895982
+      },
+      {
+        "ticker": "MSFT",
+        "price": 439.5172,
+        "oracleAgeHours": 4.13,
+        "ret1d": -0.03854806813682499,
+        "ret5d": -0.05936315557097427,
+        "ret20d": -0.1599321957245169,
+        "vol20d": 0.3507525308744495,
+        "maxDrawdown20d": -0.16325555179664575,
+        "onchainSupply": 2715.09219961,
+        "supplyChange7d": -0.050501197468160064,
+        "multiplier": 1.001392837859284
+      },
+      {
+        "ticker": "MSTR",
+        "price": 63.8974,
+        "oracleAgeHours": 0.19,
+        "ret1d": -0.08737557394843964,
+        "ret5d": -0.0974545247936438,
+        "ret20d": -0.4426377722435081,
+        "vol20d": 1.0649939966680946,
+        "maxDrawdown20d": -0.4426377722435081,
+        "onchainSupply": 28081.97804302,
+        "supplyChange7d": -0.009558078858200036,
+        "multiplier": 1
+      },
+      {
+        "ticker": "NVDA",
+        "price": 125.0025,
+        "oracleAgeHours": 0.27,
+        "ret1d": -0.05645139647877295,
+        "ret5d": -0.16849789129219161,
+        "ret20d": -0.24598113622569706,
+        "vol20d": 1.2463385712260626,
+        "maxDrawdown20d": -0.24598113622569706,
+        "onchainSupply": 106352.88921821,
+        "supplyChange7d": 0.3182765887236696,
+        "multiplier": 1.0005379395763696
+      },
+      {
+        "ticker": "SNDK",
+        "price": 672.3774,
+        "oracleAgeHours": 0.87,
+        "ret1d": -0.09733466201267316,
+        "ret5d": -0.17075135496194493,
+        "ret20d": -0.28257269201184443,
+        "vol20d": 1.295741640713455,
+        "maxDrawdown20d": -0.37059745386216314,
+        "onchainSupply": 2903.91353669,
+        "supplyChange7d": 0.2686171465200069,
+        "multiplier": 8
+      },
+      {
+        "ticker": "SPCX",
+        "price": 136.6126,
+        "oracleAgeHours": 0.96,
+        "ret1d": -0.006523207934861164,
+        "ret5d": -0.01621973888308792,
+        "ret20d": -0.02339317324945478,
+        "vol20d": 0.551823030584602,
+        "maxDrawdown20d": -0.12338678818659343,
+        "onchainSupply": 34358.46781028,
+        "supplyChange7d": 0.05922118543063237,
+        "multiplier": 1
+      },
+      {
+        "ticker": "TSLA",
+        "price": 343.7756,
+        "oracleAgeHours": 2.64,
+        "ret1d": -0.01598446785439578,
+        "ret5d": -0.19160307741689708,
+        "ret20d": -0.13690352438801678,
+        "vol20d": 0.7213011166085866,
+        "maxDrawdown20d": -0.19485768087124544,
+        "onchainSupply": 6618.27219819,
+        "supplyChange7d": 0.08830058601486801,
+        "multiplier": 1
+      }
+    ]
+  },
+  "decision": {
+    "source": "llm:gpt-6-luna-classic",
+    "summary": "Concentrate in the least-weak recent performers, while trimming META and retaining a cash buffer. Avoid adding to severe momentum laggards; total invested is 95%.",
+    "perAsset": {
+      "AAPL": "Strongest 20-day result; raise from current weight, within cap.",
+      "META": "Only clear positive 20-day momentum; trim concentration modestly.",
+      "SPCX": "Least negative 20-day return after AAPL and META; use as a relative-strength holding.",
+      "AMZN": "Negative momentum; keep a small position.",
+      "GOOGL": "Weak momentum; only a small allocation.",
+      "MSFT": "Severe 20-day decline; minimal allocation.",
+      "MSTR": "Exit after extreme 20-day drawdown and high volatility.",
+      "NVDA": "Avoid severe momentum and volatility despite high supply growth.",
+      "SNDK": "Avoid deep losses; multiplier increases exposure risk.",
+      "TSLA": "Avoid sharp recent losses and high volatility."
+    },
+    "risks": [
+      "All signals show negative 1-day returns.",
+      "SPCX and META remain volatile.",
+      "5% NAV stays in cash."
+    ],
+    "current": {
+      "AAPL": "11.9%",
+      "AMZN": "0.0%",
+      "GOOGL": "0.0%",
+      "META": "27.8%",
+      "MSFT": "0.0%",
+      "MSTR": "0.3%",
+      "NVDA": "0.0%",
+      "SNDK": "0.3%",
+      "SPCX": "0.0%",
+      "TSLA": "0.0%"
+    },
+    "baseline": {
+      "META": "29.7%"
+    },
+    "proposed": {
+      "AAPL": "27.0%",
+      "META": "24.0%",
+      "SPCX": "22.0%",
+      "AMZN": "10.0%",
+      "GOOGL": "7.0%",
+      "MSFT": "5.0%"
+    },
+    "final": {
+      "AAPL": "26.9%",
+      "META": "23.9%",
+      "SPCX": "21.9%",
+      "AMZN": "9.9%",
+      "GOOGL": "7.0%",
+      "MSFT": "5.0%"
+    },
+    "frozen": []
+  },
+  "leashCorrections": [
+    "total exposure 95.0% above 94.5% (cash floor 5.0%), scaled down",
+    "turnover budget $7,784.93 < desired $59,363.35: trades scaled to 13.1%"
+  ],
+  "trades": [
+    {
+      "ticker": "META",
+      "side": "sell",
+      "amountIn": "76870540",
+      "minAmountOut": "489925337",
+      "notionalUsd": 492.387274
+    },
+    {
+      "ticker": "AAPL",
+      "side": "buy",
+      "amountIn": "1852161085",
+      "minAmountOut": "539690911",
+      "notionalUsd": 1852.161085
+    },
+    {
+      "ticker": "AMZN",
+      "side": "buy",
+      "amountIn": "1236447364",
+      "minAmountOut": "493220728",
+      "notionalUsd": 1236.447364
+    },
+    {
+      "ticker": "GOOGL",
+      "side": "buy",
+      "amountIn": "865515641",
+      "minAmountOut": "319422726",
+      "notionalUsd": 865.515641
+    },
+    {
+      "ticker": "MSFT",
+      "side": "buy",
+      "amountIn": "618223681",
+      "minAmountOut": "139956433",
+      "notionalUsd": 618.223681
+    },
+    {
+      "ticker": "SPCX",
+      "side": "buy",
+      "amountIn": "2720174258",
+      "minAmountOut": "1981202667",
+      "notionalUsd": 2720.174258
+    }
+  ],
+  "disclaimer": "Testnet demonstration on mirrored prices. Not investment advice. Not available to US persons."
+}
