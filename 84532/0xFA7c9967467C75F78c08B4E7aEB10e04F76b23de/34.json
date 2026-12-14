@@ -1,0 +1,196 @@
+{
+  "schema": "leash.rationale/v1",
+  "chainId": 84532,
+  "vault": "0xFA7c9967467C75F78c08B4E7aEB10e04F76b23de",
+  "epoch": 34,
+  "agent": "0x447406ff8B4f98e4328974e26be1B92606D07f3d",
+  "builderCode": "bc_dm1hqi1l",
+  "createdAt": "2026-12-14T21:46:49.947Z",
+  "profile": {
+    "id": "steady",
+    "name": "Steady Megacaps",
+    "style": "Capital preservation. Hold a diversified core of the six largest US megacaps, prefer lower volatility, trade rarely and only when weights drift or risk rises."
+  },
+  "mandate": {
+    "caps": {
+      "AAPL": "20.0%",
+      "MSFT": "20.0%",
+      "GOOGL": "20.0%",
+      "AMZN": "20.0%",
+      "META": "20.0%",
+      "NVDA": "20.0%"
+    },
+    "minCash": "20.0%",
+    "maxTurnoverPerWindow": "25% per 24h",
+    "maxSlippage": "0.3%",
+    "maxOracleAge": "26.0h",
+    "cooldown": "6h",
+    "expiry": "2027-11-20T20:58:47.000Z"
+  },
+  "market": {
+    "asOf": "2026-12-14T21:46:37.000Z",
+    "source": "Base mainnet Chainlink tokenized-equity feeds (total-return) + Coinbase Tokenized Stocks API",
+    "signals": [
+      {
+        "ticker": "AAPL",
+        "price": 332.2618,
+        "oracleAgeHours": 2.29,
+        "ret1d": -0.02173292838122176,
+        "ret5d": -0.04487884992812108,
+        "ret20d": -0.05595522194298741,
+        "vol20d": 0.2215160460952839,
+        "maxDrawdown20d": -0.07274587846072866,
+        "onchainSupply": 7556.39388051,
+        "supplyChange7d": 0.2415762389552989,
+        "multiplier": 1.0005003893019802
+      },
+      {
+        "ticker": "AMZN",
+        "price": 252.6987,
+        "oracleAgeHours": 0.76,
+        "ret1d": -0.0012698440044767167,
+        "ret5d": -0.0063753163803526025,
+        "ret20d": -0.019388408544985247,
+        "vol20d": 0.3737457610162336,
+        "maxDrawdown20d": -0.08396038788114857,
+        "onchainSupply": 11771.50295316,
+        "supplyChange7d": 0.12813260066164456,
+        "multiplier": 1
+      },
+      {
+        "ticker": "GOOGL",
+        "price": 267.9359,
+        "oracleAgeHours": 0.11,
+        "ret1d": -0.0005974519225274699,
+        "ret5d": -0.06887025316769346,
+        "ret20d": -0.05851066555346751,
+        "vol20d": 0.4491204965069274,
+        "maxDrawdown20d": -0.10726354379986636,
+        "onchainSupply": 42416.32554666,
+        "supplyChange7d": 0.13960153381115603,
+        "multiplier": 1.00084752998905
+      },
+      {
+        "ticker": "META",
+        "price": 660.4487,
+        "oracleAgeHours": 1.67,
+        "ret1d": -0.035481939105329485,
+        "ret5d": 0.01117707736434026,
+        "ret20d": 0.05345274480403117,
+        "vol20d": 0.5142628926536278,
+        "maxDrawdown20d": -0.10623695133579258,
+        "onchainSupply": 9896.23798148,
+        "supplyChange7d": 0.08268310302935844,
+        "multiplier": 1.0003137922895982
+      },
+      {
+        "ticker": "MSFT",
+        "price": 429.3126,
+        "oracleAgeHours": 1.4,
+        "ret1d": -0.028197572290030393,
+        "ret5d": -0.06183689429291073,
+        "ret20d": -0.17155698768943595,
+        "vol20d": 0.3559440247597223,
+        "maxDrawdown20d": -0.17155698768943595,
+        "onchainSupply": 2959.9702388,
+        "supplyChange7d": 0.03697789799617235,
+        "multiplier": 1.001392837859284
+      },
+      {
+        "ticker": "NVDA",
+        "price": 124.8771,
+        "oracleAgeHours": 0.17,
+        "ret1d": -0.019061341273352905,
+        "ret5d": -0.04393047909710379,
+        "ret20d": -0.19730139947405323,
+        "vol20d": 1.2453079565006802,
+        "maxDrawdown20d": -0.24519322871787053,
+        "onchainSupply": 113594.99340378,
+        "supplyChange7d": 0.3078185261891364,
+        "multiplier": 1.0005379395763696
+      }
+    ]
+  },
+  "decision": {
+    "source": "llm:gpt-6-luna-classic",
+    "summary": "Retain baseline weights: no signal justifies trading, and this preserves at least 20% cash while respecting name caps.",
+    "perAsset": {
+      "AAPL": "Hold baseline; modest declines do not justify a change.",
+      "AMZN": "Hold baseline; comparatively stable signals.",
+      "GOOGL": "Hold baseline; recent weakness alone does not warrant trading.",
+      "META": "Hold baseline; positive 20-day return offsets recent volatility.",
+      "MSFT": "Hold baseline; sharp decline raises risk, but trade rarely under mandate.",
+      "NVDA": "Hold baseline; high volatility and drawdown counsel against increasing exposure."
+    },
+    "risks": [
+      "MSFT and NVDA have sharp 20-day declines.",
+      "NVDA volatility is elevated at 125%.",
+      "Cash remains at least 21.9%."
+    ],
+    "current": {
+      "AAPL": "19.4%",
+      "MSFT": "13.9%",
+      "GOOGL": "11.6%",
+      "AMZN": "15.1%",
+      "META": "14.0%",
+      "NVDA": "3.4%"
+    },
+    "baseline": {
+      "AAPL": "19.7%",
+      "MSFT": "13.1%",
+      "GOOGL": "12.2%",
+      "AMZN": "16.3%",
+      "META": "13.1%",
+      "NVDA": "3.7%"
+    },
+    "proposed": {
+      "AAPL": "19.7%",
+      "AMZN": "16.3%",
+      "GOOGL": "12.2%",
+      "META": "13.1%",
+      "MSFT": "13.1%",
+      "NVDA": "3.7%"
+    },
+    "final": {
+      "AAPL": "19.7%",
+      "AMZN": "16.3%",
+      "GOOGL": "12.2%",
+      "META": "13.1%",
+      "MSFT": "13.1%",
+      "NVDA": "3.7%"
+    },
+    "frozen": []
+  },
+  "leashCorrections": [],
+  "trades": [
+    {
+      "ticker": "MSFT",
+      "side": "sell",
+      "amountIn": "194520477",
+      "minAmountOut": "832595674",
+      "notionalUsd": 835.100977
+    },
+    {
+      "ticker": "META",
+      "side": "sell",
+      "amountIn": "140109071",
+      "minAmountOut": "922572462",
+      "notionalUsd": 925.348508
+    },
+    {
+      "ticker": "GOOGL",
+      "side": "buy",
+      "amountIn": "608867225",
+      "minAmountOut": "226561891",
+      "notionalUsd": 608.867225
+    },
+    {
+      "ticker": "AMZN",
+      "side": "buy",
+      "amountIn": "1176184917",
+      "minAmountOut": "464053175",
+      "notionalUsd": 1176.184917
+    }
+  ],
+  "disclaimer": "Testnet demonstration on mirrored prices. Not investment advice. Not available to US persons."
+}
