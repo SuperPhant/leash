@@ -1,227 +1,232 @@
 {
  "latest": {
-  "at": "2026-12-17T20:00:53.618Z",
+  "at": "2026-12-17T22:04:03.177Z",
   "agent": "0x447406ff8B4f98e4328974e26be1B92606D07f3d",
   "relay": {
    "relayed": [
     {
      "ticker": "AAPL",
-     "round": "36893488147419103972",
-     "price": 329.96252714,
-     "updatedAt": "2026-12-17T18:09:39.000Z"
+     "round": "36893488147419103973",
+     "price": 328.21715421,
+     "updatedAt": "2026-12-17T20:13:13.000Z"
+    },
+    {
+     "ticker": "AMZN",
+     "round": "36893488147419104484",
+     "price": 258.7442,
+     "updatedAt": "2026-12-17T21:22:21.000Z"
     },
     {
      "ticker": "GOOGL",
-     "round": "36893488147419104486",
-     "price": 279.94491079,
-     "updatedAt": "2026-12-17T18:45:42.000Z"
+     "round": "36893488147419104487",
+     "price": 278.54482518,
+     "updatedAt": "2026-12-17T22:01:49.000Z"
     },
     {
      "ticker": "META",
-     "round": "36893488147419105145",
-     "price": 704.76898169,
-     "updatedAt": "2026-12-17T19:24:26.000Z"
+     "round": "36893488147419105146",
+     "price": 699.97307725,
+     "updatedAt": "2026-12-17T21:12:30.000Z"
     },
     {
      "ticker": "MSTR",
-     "round": "36893488147419109695",
-     "price": 58.451,
-     "updatedAt": "2026-12-17T19:28:19.000Z"
+     "round": "36893488147419109698",
+     "price": 58.17005,
+     "updatedAt": "2026-12-17T21:42:53.000Z"
     },
     {
      "ticker": "NVDA",
-     "round": "36893488147419105900",
-     "price": 138.26433787,
-     "updatedAt": "2026-12-17T19:58:26.000Z"
+     "round": "36893488147419105909",
+     "price": 135.5330694,
+     "updatedAt": "2026-12-17T21:59:00.000Z"
     },
     {
      "ticker": "SNDK",
-     "round": "36893488147419110806",
-     "price": 771.808,
-     "updatedAt": "2026-12-17T19:50:22.000Z"
+     "round": "36893488147419110831",
+     "price": 741.076,
+     "updatedAt": "2026-12-17T21:44:56.000Z"
     },
     {
      "ticker": "SPCX",
-     "round": "36893488147419106781",
-     "price": 151.8382,
-     "updatedAt": "2026-12-17T19:49:11.000Z"
+     "round": "36893488147419106784",
+     "price": 151.0607,
+     "updatedAt": "2026-12-17T21:40:45.000Z"
     },
     {
      "ticker": "TSLA",
-     "round": "36893488147419105348",
-     "price": 374.063925,
-     "updatedAt": "2026-12-17T19:16:29.000Z"
+     "round": "36893488147419105349",
+     "price": 376.006,
+     "updatedAt": "2026-12-17T20:06:00.000Z"
     }
    ],
    "unchanged": [
-    "AMZN",
     "MSFT"
    ],
    "multipliers": [],
-   "tx": "0x4e1dfdf4c6318a6ef7a1fdc2df2c7ebbdd6645c5d492945301663190fd22c833"
+   "tx": "0xb0d63fbef42e70e805d02617136866939d02a73ad3e039dbdbb94e48db27aa77"
   },
   "research": {
-   "asOf": "2026-12-17T20:00:50.000Z",
+   "asOf": "2026-12-17T22:01:52.000Z",
    "signals": [
     {
      "ticker": "AAPL",
-     "price": 329.96252714,
-     "updatedAt": 1797530979,
-     "ageHours": 1.8530555555555555,
+     "price": 328.21715421,
+     "updatedAt": 1797538393,
+     "ageHours": 1.8108333333333333,
      "stale": false,
-     "ret1d": 0.0025363785308576414,
-     "ret5d": -0.06009803782039047,
-     "ret20d": -0.06482873019428559,
-     "vol20d": 0.21983517396683938,
+     "ret1d": 0.004387361466370532,
+     "ret5d": -0.038820401234463064,
+     "ret20d": -0.05814106222330939,
+     "vol20d": 0.21921505166991326,
      "maxDrawdown20d": -0.08803446604347243,
      "supply": 7772.79701975,
      "supplyChange7d": 0.20771471821542442,
      "multiplier": 1.0005003893019802,
-     "closes": 23
+     "closes": 24
     },
     {
      "ticker": "AMZN",
-     "price": 260.062425,
-     "updatedAt": 1797529604,
-     "ageHours": 2.235,
+     "price": 258.7442,
+     "updatedAt": 1797542541,
+     "ageHours": 0.6586111111111111,
      "stale": false,
-     "ret1d": 0.03536804321305498,
-     "ret5d": 0.010486821169280125,
-     "ret20d": -0.025943297289401257,
-     "vol20d": 0.34806319093734767,
-     "maxDrawdown20d": -0.08396038788114857,
-     "supply": 10732.50295316,
-     "supplyChange7d": -0.09472394418329355,
+     "ret1d": 0.03316875467931113,
+     "ret5d": 0.036998844046005175,
+     "ret20d": 0.002571678216680473,
+     "vol20d": 0.3569509080288595,
+     "maxDrawdown20d": -0.052340258175259224,
+     "supply": 10534.50295316,
+     "supplyChange7d": -0.11142504921293928,
      "multiplier": 1,
-     "closes": 23
+     "closes": 24
     },
     {
      "ticker": "GOOGL",
-     "price": 279.94491079,
-     "updatedAt": 1797533142,
-     "ageHours": 1.2522222222222221,
+     "price": 278.54482518,
+     "updatedAt": 1797544909,
+     "ageHours": 0.0008333333333333334,
      "stale": false,
-     "ret1d": 0.06113021613287528,
-     "ret5d": -0.008092661386936095,
-     "ret20d": -0.01114206863763667,
-     "vol20d": 0.4465850580667747,
+     "ret1d": 0.04466601228297029,
+     "ret5d": 0.022624048731614055,
+     "ret20d": 0.018487887366201328,
+     "vol20d": 0.46594786825459994,
      "maxDrawdown20d": -0.12098502874168793,
-     "supply": 45806.45231174,
-     "supplyChange7d": 0.14512512061841254,
+     "supply": 45800.45739262,
+     "supplyChange7d": 0.14497525237640896,
      "multiplier": 1.00084752998905,
-     "closes": 23
+     "closes": 24
     },
     {
      "ticker": "META",
-     "price": 704.76898169,
-     "updatedAt": 1797535466,
-     "ageHours": 0.6066666666666667,
+     "price": 699.97307725,
+     "updatedAt": 1797541950,
+     "ageHours": 0.8227777777777778,
      "stale": false,
-     "ret1d": 0.06824135002951359,
-     "ret5d": 0.08518575707278453,
-     "ret20d": 0.13936760906010415,
-     "vol20d": 0.5173544211526149,
-     "maxDrawdown20d": -0.0941349601995004,
-     "supply": 11199.82892416,
-     "supplyChange7d": 0.1814952208360041,
+     "ret1d": 0.03219898957150136,
+     "ret5d": 0.07604803633832535,
+     "ret20d": 0.17108656542615375,
+     "vol20d": 0.5092625098773947,
+     "maxDrawdown20d": -0.06253713233272207,
+     "supply": 11224.8210818,
+     "supplyChange7d": 0.18413169992956813,
      "multiplier": 1.0003137922895982,
-     "closes": 23
+     "closes": 24
     },
     {
      "ticker": "MSFT",
      "price": 441.1370027,
      "updatedAt": 1797525032,
-     "ageHours": 3.505,
+     "ageHours": 5.522222222222222,
      "stale": false,
-     "ret1d": 0.03780770362470243,
-     "ret5d": -0.03500466444560635,
-     "ret20d": -0.13273914722243252,
-     "vol20d": 0.34451626009895275,
-     "maxDrawdown20d": -0.16552685314520343,
+     "ret1d": 0.03929150512074675,
+     "ret5d": -0.0015900617593886945,
+     "ret20d": -0.11738398089259583,
+     "vol20d": 0.3816817182325716,
+     "maxDrawdown20d": -0.15075220497942954,
      "supply": 2709.85831292,
      "supplyChange7d": -0.02312602346247772,
      "multiplier": 1.001392837859284,
-     "closes": 23
+     "closes": 24
     },
     {
      "ticker": "MSTR",
-     "price": 58.451,
-     "updatedAt": 1797535699,
-     "ageHours": 0.5419444444444445,
+     "price": 58.17005,
+     "updatedAt": 1797543773,
+     "ageHours": 0.3163888888888889,
      "stale": false,
-     "ret1d": 0.025498869470438557,
-     "ret5d": -0.16516460758408913,
-     "ret20d": -0.3531032803576962,
-     "vol20d": 1.0412723640316246,
-     "maxDrawdown20d": -0.40526915755456194,
-     "supply": 32347.97804302,
-     "supplyChange7d": 0.1287599562837527,
+     "ret1d": 0.082485229123052,
+     "ret5d": -0.09476940707521353,
+     "ret20d": -0.326033483953192,
+     "vol20d": 1.1158196894823542,
+     "maxDrawdown20d": -0.37738964198818215,
+     "supply": 32465.97804302,
+     "supplyChange7d": 0.13287748334106508,
      "multiplier": 1,
-     "closes": 23
+     "closes": 24
     },
     {
      "ticker": "NVDA",
-     "price": 138.26433787,
-     "updatedAt": 1797537506,
-     "ageHours": 0.04,
+     "price": 135.5330694,
+     "updatedAt": 1797544740,
+     "ageHours": 0.04777777777777778,
      "stale": false,
-     "ret1d": 0.15340451102666175,
-     "ret5d": 0.043652292195828446,
-     "ret20d": -0.08651319592249518,
-     "vol20d": 1.2551087068066906,
+     "ret1d": 0.09882784303039127,
+     "ret5d": 0.07967901400963617,
+     "ret20d": -0.07476016953019304,
+     "vol20d": 1.322479117636153,
      "maxDrawdown20d": -0.27135626514100675,
-     "supply": 111799.95902419,
-     "supplyChange7d": 0.050683751308919334,
+     "supply": 111323.21548341,
+     "supplyChange7d": 0.04620336780778911,
      "multiplier": 1.0005379395763696,
-     "closes": 23
+     "closes": 24
     },
     {
      "ticker": "SNDK",
-     "price": 771.808,
-     "updatedAt": 1797537022,
-     "ageHours": 0.17444444444444446,
+     "price": 741.076,
+     "updatedAt": 1797543896,
+     "ageHours": 0.2822222222222222,
      "stale": false,
-     "ret1d": 0.17303892661515352,
-     "ret5d": 0.03615078938889482,
-     "ret20d": -0.008955645510781318,
-     "vol20d": 1.3343724226705955,
-     "maxDrawdown20d": -0.2425613056276945,
-     "supply": 2328.66353669,
-     "supplyChange7d": -0.17654358717924568,
+     "ret1d": 0.005912694103594296,
+     "ret5d": 0.08795883738635957,
+     "ret20d": -0.02469595612766351,
+     "vol20d": 1.343967810385902,
+     "maxDrawdown20d": -0.2236796908826978,
+     "supply": 2442.41353669,
+     "supplyChange7d": -0.1363195850928377,
      "multiplier": 8,
-     "closes": 23
+     "closes": 24
     },
     {
      "ticker": "SPCX",
-     "price": 151.8382,
-     "updatedAt": 1797536951,
-     "ageHours": 0.19416666666666665,
+     "price": 151.0607,
+     "updatedAt": 1797543645,
+     "ageHours": 0.35194444444444445,
      "stale": false,
-     "ret1d": 0.012828602874962458,
-     "ret5d": 0.10420032339548535,
-     "ret20d": 0.056375969666399905,
-     "vol20d": 0.5620190437619959,
-     "maxDrawdown20d": -0.12338678818659343,
-     "supply": 32459.12197436,
-     "supplyChange7d": -0.05036051131524577,
+     "ret1d": 0.02288825441129516,
+     "ret5d": 0.08192232627262785,
+     "ret20d": 0.09852340696300343,
+     "vol20d": 0.5454580954960379,
+     "maxDrawdown20d": -0.08371966184892277,
+     "supply": 32549.12197436,
+     "supplyChange7d": -0.04772742857045864,
      "multiplier": 1,
-     "closes": 23
+     "closes": 24
     },
     {
      "ticker": "TSLA",
-     "price": 374.063925,
-     "updatedAt": 1797534989,
-     "ageHours": 0.7391666666666666,
+     "price": 376.006,
+     "updatedAt": 1797537960,
+     "ageHours": 1.931111111111111,
      "stale": false,
-     "ret1d": 0.020678648950640532,
-     "ret5d": 0.07071202131841225,
-     "ret20d": -0.026209301886657488,
-     "vol20d": 0.7342307323400974,
+     "ret1d": 0.03338097070301749,
+     "ret5d": 0.08259865598673266,
+     "ret20d": 0.002573853984380703,
+     "vol20d": 0.740088881524954,
      "maxDrawdown20d": -0.1865612740792787,
      "supply": 6698.21863997,
      "supplyChange7d": 0.020405375910056422,
      "multiplier": 1,
-     "closes": 23
+     "closes": 24
     }
    ]
   },
@@ -229,33 +234,306 @@
    {
     "vault": "0xFA7c9967467C75F78c08B4E7aEB10e04F76b23de",
     "name": "Steady Megacaps",
-    "status": "on-target",
-    "at": "2026-12-17T20:00:51.473Z",
-    "epoch": 36,
-    "nav": "$100,730.64",
-    "detail": "portfolio already within tolerance of targets"
+    "status": "rebalanced",
+    "at": "2026-12-17T22:01:57.681Z",
+    "epoch": 37,
+    "nav": "$100,318.25",
+    "tx": "0x8bdc9a1d5618fbca912b3df8ceb1751a5bdfea174d078c6d5aa36eb9e27a5ed9",
+    "note": "https://raw.githubusercontent.com/SuperPhant/leash/notes/84532/0xFA7c9967467C75F78c08B4E7aEB10e04F76b23de/37.json",
+    "detail": "sell MSFT $827.51"
    },
    {
     "vault": "0xD3968A5043a56b20039132384467460D4e5cCF9C",
     "name": "Balanced Ten",
-    "status": "cooldown",
-    "at": "2026-12-17T20:00:53.477Z",
-    "epoch": 62,
-    "nav": "$104,968.5",
-    "detail": "next rebalance allowed at 2026-12-17T22:01:02.000Z"
+    "status": "rebalanced",
+    "at": "2026-12-17T22:02:28.528Z",
+    "epoch": 63,
+    "nav": "$104,424.48",
+    "tx": "0xe5c9dba49fff5087aa478f0d2c92432216abe64a530f740a8afacf0a24584c0a",
+    "note": "https://raw.githubusercontent.com/SuperPhant/leash/notes/84532/0xD3968A5043a56b20039132384467460D4e5cCF9C/63.json",
+    "detail": "sell MSTR $568.38, sell TSLA $547.21, buy GOOGL $755.18, buy NVDA $572.67"
    },
    {
     "vault": "0x705b1B7Ed27e9cbFee45cc0Ecc824C2E9B1E4518",
     "name": "Momentum Hunter",
-    "status": "cooldown",
-    "at": "2026-12-17T20:00:53.549Z",
-    "epoch": 73,
-    "nav": "$99,116.99",
-    "detail": "next rebalance allowed at 2026-12-17T20:01:49.000Z"
+    "status": "rebalanced",
+    "at": "2026-12-17T22:03:16.255Z",
+    "epoch": 74,
+    "nav": "$98,378.34",
+    "tx": "0x00b4d7d82e5d7dd1d366d7082a9f10cbe298e93cea572b14387e4ed269315e24",
+    "note": "https://raw.githubusercontent.com/SuperPhant/leash/notes/84532/0x705b1B7Ed27e9cbFee45cc0Ecc824C2E9B1E4518/74.json",
+    "detail": "sell SNDK $3,155.42, sell TSLA $1,093.28, buy AMZN $4,340.6"
    }
   ]
  },
  "history": [
+  {
+   "at": "2026-12-17T22:04:03.177Z",
+   "agent": "0x447406ff8B4f98e4328974e26be1B92606D07f3d",
+   "relay": {
+    "relayed": [
+     {
+      "ticker": "AAPL",
+      "round": "36893488147419103973",
+      "price": 328.21715421,
+      "updatedAt": "2026-12-17T20:13:13.000Z"
+     },
+     {
+      "ticker": "AMZN",
+      "round": "36893488147419104484",
+      "price": 258.7442,
+      "updatedAt": "2026-12-17T21:22:21.000Z"
+     },
+     {
+      "ticker": "GOOGL",
+      "round": "36893488147419104487",
+      "price": 278.54482518,
+      "updatedAt": "2026-12-17T22:01:49.000Z"
+     },
+     {
+      "ticker": "META",
+      "round": "36893488147419105146",
+      "price": 699.97307725,
+      "updatedAt": "2026-12-17T21:12:30.000Z"
+     },
+     {
+      "ticker": "MSTR",
+      "round": "36893488147419109698",
+      "price": 58.17005,
+      "updatedAt": "2026-12-17T21:42:53.000Z"
+     },
+     {
+      "ticker": "NVDA",
+      "round": "36893488147419105909",
+      "price": 135.5330694,
+      "updatedAt": "2026-12-17T21:59:00.000Z"
+     },
+     {
+      "ticker": "SNDK",
+      "round": "36893488147419110831",
+      "price": 741.076,
+      "updatedAt": "2026-12-17T21:44:56.000Z"
+     },
+     {
+      "ticker": "SPCX",
+      "round": "36893488147419106784",
+      "price": 151.0607,
+      "updatedAt": "2026-12-17T21:40:45.000Z"
+     },
+     {
+      "ticker": "TSLA",
+      "round": "36893488147419105349",
+      "price": 376.006,
+      "updatedAt": "2026-12-17T20:06:00.000Z"
+     }
+    ],
+    "unchanged": [
+     "MSFT"
+    ],
+    "multipliers": [],
+    "tx": "0xb0d63fbef42e70e805d02617136866939d02a73ad3e039dbdbb94e48db27aa77"
+   },
+   "research": {
+    "asOf": "2026-12-17T22:01:52.000Z",
+    "signals": [
+     {
+      "ticker": "AAPL",
+      "price": 328.21715421,
+      "updatedAt": 1797538393,
+      "ageHours": 1.8108333333333333,
+      "stale": false,
+      "ret1d": 0.004387361466370532,
+      "ret5d": -0.038820401234463064,
+      "ret20d": -0.05814106222330939,
+      "vol20d": 0.21921505166991326,
+      "maxDrawdown20d": -0.08803446604347243,
+      "supply": 7772.79701975,
+      "supplyChange7d": 0.20771471821542442,
+      "multiplier": 1.0005003893019802,
+      "closes": 24
+     },
+     {
+      "ticker": "AMZN",
+      "price": 258.7442,
+      "updatedAt": 1797542541,
+      "ageHours": 0.6586111111111111,
+      "stale": false,
+      "ret1d": 0.03316875467931113,
+      "ret5d": 0.036998844046005175,
+      "ret20d": 0.002571678216680473,
+      "vol20d": 0.3569509080288595,
+      "maxDrawdown20d": -0.052340258175259224,
+      "supply": 10534.50295316,
+      "supplyChange7d": -0.11142504921293928,
+      "multiplier": 1,
+      "closes": 24
+     },
+     {
+      "ticker": "GOOGL",
+      "price": 278.54482518,
+      "updatedAt": 1797544909,
+      "ageHours": 0.0008333333333333334,
+      "stale": false,
+      "ret1d": 0.04466601228297029,
+      "ret5d": 0.022624048731614055,
+      "ret20d": 0.018487887366201328,
+      "vol20d": 0.46594786825459994,
+      "maxDrawdown20d": -0.12098502874168793,
+      "supply": 45800.45739262,
+      "supplyChange7d": 0.14497525237640896,
+      "multiplier": 1.00084752998905,
+      "closes": 24
+     },
+     {
+      "ticker": "META",
+      "price": 699.97307725,
+      "updatedAt": 1797541950,
+      "ageHours": 0.8227777777777778,
+      "stale": false,
+      "ret1d": 0.03219898957150136,
+      "ret5d": 0.07604803633832535,
+      "ret20d": 0.17108656542615375,
+      "vol20d": 0.5092625098773947,
+      "maxDrawdown20d": -0.06253713233272207,
+      "supply": 11224.8210818,
+      "supplyChange7d": 0.18413169992956813,
+      "multiplier": 1.0003137922895982,
+      "closes": 24
+     },
+     {
+      "ticker": "MSFT",
+      "price": 441.1370027,
+      "updatedAt": 1797525032,
+      "ageHours": 5.522222222222222,
+      "stale": false,
+      "ret1d": 0.03929150512074675,
+      "ret5d": -0.0015900617593886945,
+      "ret20d": -0.11738398089259583,
+      "vol20d": 0.3816817182325716,
+      "maxDrawdown20d": -0.15075220497942954,
+      "supply": 2709.85831292,
+      "supplyChange7d": -0.02312602346247772,
+      "multiplier": 1.001392837859284,
+      "closes": 24
+     },
+     {
+      "ticker": "MSTR",
+      "price": 58.17005,
+      "updatedAt": 1797543773,
+      "ageHours": 0.3163888888888889,
+      "stale": false,
+      "ret1d": 0.082485229123052,
+      "ret5d": -0.09476940707521353,
+      "ret20d": -0.326033483953192,
+      "vol20d": 1.1158196894823542,
+      "maxDrawdown20d": -0.37738964198818215,
+      "supply": 32465.97804302,
+      "supplyChange7d": 0.13287748334106508,
+      "multiplier": 1,
+      "closes": 24
+     },
+     {
+      "ticker": "NVDA",
+      "price": 135.5330694,
+      "updatedAt": 1797544740,
+      "ageHours": 0.04777777777777778,
+      "stale": false,
+      "ret1d": 0.09882784303039127,
+      "ret5d": 0.07967901400963617,
+      "ret20d": -0.07476016953019304,
+      "vol20d": 1.322479117636153,
+      "maxDrawdown20d": -0.27135626514100675,
+      "supply": 111323.21548341,
+      "supplyChange7d": 0.04620336780778911,
+      "multiplier": 1.0005379395763696,
+      "closes": 24
+     },
+     {
+      "ticker": "SNDK",
+      "price": 741.076,
+      "updatedAt": 1797543896,
+      "ageHours": 0.2822222222222222,
+      "stale": false,
+      "ret1d": 0.005912694103594296,
+      "ret5d": 0.08795883738635957,
+      "ret20d": -0.02469595612766351,
+      "vol20d": 1.343967810385902,
+      "maxDrawdown20d": -0.2236796908826978,
+      "supply": 2442.41353669,
+      "supplyChange7d": -0.1363195850928377,
+      "multiplier": 8,
+      "closes": 24
+     },
+     {
+      "ticker": "SPCX",
+      "price": 151.0607,
+      "updatedAt": 1797543645,
+      "ageHours": 0.35194444444444445,
+      "stale": false,
+      "ret1d": 0.02288825441129516,
+      "ret5d": 0.08192232627262785,
+      "ret20d": 0.09852340696300343,
+      "vol20d": 0.5454580954960379,
+      "maxDrawdown20d": -0.08371966184892277,
+      "supply": 32549.12197436,
+      "supplyChange7d": -0.04772742857045864,
+      "multiplier": 1,
+      "closes": 24
+     },
+     {
+      "ticker": "TSLA",
+      "price": 376.006,
+      "updatedAt": 1797537960,
+      "ageHours": 1.931111111111111,
+      "stale": false,
+      "ret1d": 0.03338097070301749,
+      "ret5d": 0.08259865598673266,
+      "ret20d": 0.002573853984380703,
+      "vol20d": 0.740088881524954,
+      "maxDrawdown20d": -0.1865612740792787,
+      "supply": 6698.21863997,
+      "supplyChange7d": 0.020405375910056422,
+      "multiplier": 1,
+      "closes": 24
+     }
+    ]
+   },
+   "vaults": [
+    {
+     "vault": "0xFA7c9967467C75F78c08B4E7aEB10e04F76b23de",
+     "name": "Steady Megacaps",
+     "status": "rebalanced",
+     "at": "2026-12-17T22:01:57.681Z",
+     "epoch": 37,
+     "nav": "$100,318.25",
+     "tx": "0x8bdc9a1d5618fbca912b3df8ceb1751a5bdfea174d078c6d5aa36eb9e27a5ed9",
+     "note": "https://raw.githubusercontent.com/SuperPhant/leash/notes/84532/0xFA7c9967467C75F78c08B4E7aEB10e04F76b23de/37.json",
+     "detail": "sell MSFT $827.51"
+    },
+    {
+     "vault": "0xD3968A5043a56b20039132384467460D4e5cCF9C",
+     "name": "Balanced Ten",
+     "status": "rebalanced",
+     "at": "2026-12-17T22:02:28.528Z",
+     "epoch": 63,
+     "nav": "$104,424.48",
+     "tx": "0xe5c9dba49fff5087aa478f0d2c92432216abe64a530f740a8afacf0a24584c0a",
+     "note": "https://raw.githubusercontent.com/SuperPhant/leash/notes/84532/0xD3968A5043a56b20039132384467460D4e5cCF9C/63.json",
+     "detail": "sell MSTR $568.38, sell TSLA $547.21, buy GOOGL $755.18, buy NVDA $572.67"
+    },
+    {
+     "vault": "0x705b1B7Ed27e9cbFee45cc0Ecc824C2E9B1E4518",
+     "name": "Momentum Hunter",
+     "status": "rebalanced",
+     "at": "2026-12-17T22:03:16.255Z",
+     "epoch": 74,
+     "nav": "$98,378.34",
+     "tx": "0x00b4d7d82e5d7dd1d366d7082a9f10cbe298e93cea572b14387e4ed269315e24",
+     "note": "https://raw.githubusercontent.com/SuperPhant/leash/notes/84532/0x705b1B7Ed27e9cbFee45cc0Ecc824C2E9B1E4518/74.json",
+     "detail": "sell SNDK $3,155.42, sell TSLA $1,093.28, buy AMZN $4,340.6"
+    }
+   ]
+  },
   {
    "at": "2026-12-17T20:00:53.618Z",
    "agent": "0x447406ff8B4f98e4328974e26be1B92606D07f3d",
