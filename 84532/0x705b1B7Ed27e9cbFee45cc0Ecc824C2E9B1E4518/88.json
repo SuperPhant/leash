@@ -1,0 +1,260 @@
+{
+  "schema": "leash.rationale/v1",
+  "chainId": 84532,
+  "vault": "0x705b1B7Ed27e9cbFee45cc0Ecc824C2E9B1E4518",
+  "epoch": 88,
+  "agent": "0x447406ff8B4f98e4328974e26be1B92606D07f3d",
+  "builderCode": "bc_dm1hqi1l",
+  "createdAt": "2026-12-23T14:05:13.926Z",
+  "profile": {
+    "id": "momentum",
+    "name": "Momentum Hunter",
+    "style": "Aggressive. Concentrate in the strongest recent performers among the ten names and rotate out of laggards quickly, within the caps."
+  },
+  "mandate": {
+    "caps": {
+      "AAPL": "30.0%",
+      "AMZN": "30.0%",
+      "GOOGL": "30.0%",
+      "META": "30.0%",
+      "MSFT": "30.0%",
+      "MSTR": "30.0%",
+      "NVDA": "30.0%",
+      "SNDK": "30.0%",
+      "SPCX": "30.0%",
+      "TSLA": "30.0%"
+    },
+    "minCash": "5.0%",
+    "maxTurnoverPerWindow": "60% per 24h",
+    "maxSlippage": "0.5%",
+    "maxOracleAge": "26.0h",
+    "cooldown": "2h",
+    "expiry": "2027-11-20T20:58:47.000Z"
+  },
+  "market": {
+    "asOf": "2026-12-23T14:03:35.000Z",
+    "source": "Base mainnet Chainlink tokenized-equity feeds (total-return) + Coinbase Tokenized Stocks API",
+    "signals": [
+      {
+        "ticker": "AAPL",
+        "price": 342.3152,
+        "oracleAgeHours": 0.65,
+        "ret1d": 0.00008681308685121181,
+        "ret5d": 0.04006794075019471,
+        "ret20d": -0.029254798501783696,
+        "vol20d": 0.22183321250920235,
+        "maxDrawdown20d": -0.08803446604347243,
+        "onchainSupply": 7772.79701975,
+        "supplyChange7d": 0,
+        "multiplier": 1.0005003893019802
+      },
+      {
+        "ticker": "AMZN",
+        "price": 272.895,
+        "oracleAgeHours": 16.37,
+        "ret1d": 0.010843897876596342,
+        "ret5d": 0.08645746171376567,
+        "ret20d": 0.0812625923438548,
+        "vol20d": 0.29966549391994896,
+        "maxDrawdown20d": -0.04914827775096342,
+        "onchainSupply": 8920.50295316,
+        "supplyChange7d": -0.3032219570034794,
+        "multiplier": 1
+      },
+      {
+        "ticker": "GOOGL",
+        "price": 291.4676,
+        "oracleAgeHours": 9.28,
+        "ret1d": 0.0011044739036050188,
+        "ret5d": 0.10480696483104035,
+        "ret20d": 0.044973024372665815,
+        "vol20d": 0.4013663530364516,
+        "maxDrawdown20d": -0.12098502874168793,
+        "onchainSupply": 45988.29819171,
+        "supplyChange7d": 0.0008480422445182878,
+        "multiplier": 1.00084752998905
+      },
+      {
+        "ticker": "META",
+        "price": 733.4995,
+        "oracleAgeHours": 6.09,
+        "ret1d": 0.01506024933416339,
+        "ret5d": 0.11178908560787648,
+        "ret20d": 0.24463791608406726,
+        "vol20d": 0.3680043274003268,
+        "maxDrawdown20d": -0.037353986881823564,
+        "onchainSupply": 10994.87968962,
+        "supplyChange7d": -0.02109535407719132,
+        "multiplier": 1.0007124949496642
+      },
+      {
+        "ticker": "MSFT",
+        "price": 459.9837,
+        "oracleAgeHours": 6.33,
+        "ret1d": 0.00009552636377141432,
+        "ret5d": 0.08214588666112421,
+        "ret20d": -0.07058985939284301,
+        "vol20d": 0.3745656454317071,
+        "maxDrawdown20d": -0.1423677447697076,
+        "onchainSupply": 2709.85831292,
+        "supplyChange7d": -0.07875466141568754,
+        "multiplier": 1.001392837859284
+      },
+      {
+        "ticker": "MSTR",
+        "price": 60.955,
+        "oracleAgeHours": 0.29,
+        "ret1d": 0.051764299887844034,
+        "ret5d": 0.0694305245174689,
+        "ret20d": -0.21358864125521337,
+        "vol20d": 1.0177919372182682,
+        "maxDrawdown20d": -0.3699924733225005,
+        "onchainSupply": 32454.97804302,
+        "supplyChange7d": 0.005421317194416186,
+        "multiplier": 1
+      },
+      {
+        "ticker": "NVDA",
+        "price": 134.6878,
+        "oracleAgeHours": 0.5,
+        "ret1d": -0.044975894794634486,
+        "ret5d": 0.12356886004500556,
+        "ret20d": -0.13314116725165848,
+        "vol20d": 0.6714328904407889,
+        "maxDrawdown20d": -0.23507050075371427,
+        "onchainSupply": 117695.78742415,
+        "supplyChange7d": -0.012287784033124471,
+        "multiplier": 1.0005379395763696
+      },
+      {
+        "ticker": "SNDK",
+        "price": 684.72,
+        "oracleAgeHours": 0.51,
+        "ret1d": -0.06759627430687942,
+        "ret5d": 0.04067749211193461,
+        "ret20d": 0.09930193877354432,
+        "vol20d": 1.0451772730558935,
+        "maxDrawdown20d": -0.1967604574620816,
+        "onchainSupply": 2996.78853669,
+        "supplyChange7d": 0.15303736146465674,
+        "multiplier": 8
+      },
+      {
+        "ticker": "SPCX",
+        "price": 152.915,
+        "oracleAgeHours": 1.45,
+        "ret1d": 0.0053649267911031195,
+        "ret5d": 0.020011339759196778,
+        "ret20d": 0.21361111111111097,
+        "vol20d": 0.3915131525747462,
+        "maxDrawdown20d": -0.08336197021764036,
+        "onchainSupply": 33699.12197436,
+        "supplyChange7d": 0.04196364985903189,
+        "multiplier": 1
+      },
+      {
+        "ticker": "TSLA",
+        "price": 391.1118,
+        "oracleAgeHours": 6.29,
+        "ret1d": -0.003028785903722353,
+        "ret5d": 0.06719585708029374,
+        "ret20d": 0.015179360321338153,
+        "vol20d": 0.5708348602621431,
+        "maxDrawdown20d": -0.1865612740792787,
+        "onchainSupply": 6577.99923095,
+        "supplyChange7d": -0.0066037928266602375,
+        "multiplier": 1
+      }
+    ]
+  },
+  "decision": {
+    "source": "llm:accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b",
+    "summary": "Rotate into META/AMZN/TSLA; out of laggards MSFT/MSTR/NVDA.",
+    "perAsset": {
+      "AMZN": "Strong 5d/20d, raise to 25.",
+      "GOOGL": "Moderate trim to 15.",
+      "META": "Momentum leader, keep 30.",
+      "MSFT": "Weak 20d, cut to 10.",
+      "TSLA": "Positive 20d, add 10."
+    },
+    "risks": [
+      "MSTR tail risk high vol.",
+      "NVDA/SNDK concentrated volatility.",
+      "Cash floor 5% maintained."
+    ],
+    "current": {
+      "AAPL": "0.0%",
+      "AMZN": "23.2%",
+      "GOOGL": "13.9%",
+      "META": "29.4%",
+      "MSFT": "0.0%",
+      "MSTR": "0.3%",
+      "NVDA": "0.0%",
+      "SNDK": "0.0%",
+      "SPCX": "25.9%",
+      "TSLA": "0.0%"
+    },
+    "baseline": {
+      "META": "29.7%",
+      "SPCX": "27.6%",
+      "AMZN": "22.1%",
+      "GOOGL": "13.6%"
+    },
+    "proposed": {
+      "AMZN": "25.0%",
+      "GOOGL": "15.0%",
+      "META": "30.0%",
+      "MSFT": "10.0%",
+      "TSLA": "10.0%"
+    },
+    "final": {
+      "AMZN": "25.1%",
+      "GOOGL": "15.1%",
+      "META": "29.7%",
+      "MSFT": "10.1%",
+      "TSLA": "10.1%"
+    },
+    "frozen": []
+  },
+  "leashCorrections": [
+    "META: 30.0% exceeds cap 30.0%, clipped"
+  ],
+  "trades": [
+    {
+      "ticker": "SPCX",
+      "side": "sell",
+      "amountIn": "17165496654",
+      "minAmountOut": "26117376111",
+      "notionalUsd": 26248.619208
+    },
+    {
+      "ticker": "AMZN",
+      "side": "buy",
+      "amountIn": "1906318829",
+      "minAmountOut": "695061189",
+      "notionalUsd": 1906.318829
+    },
+    {
+      "ticker": "GOOGL",
+      "side": "buy",
+      "amountIn": "1152581813",
+      "minAmountOut": "393463584",
+      "notionalUsd": 1152.581813
+    },
+    {
+      "ticker": "MSFT",
+      "side": "buy",
+      "amountIn": "10196399610",
+      "minAmountOut": "2205603881",
+      "notionalUsd": 10196.39961
+    },
+    {
+      "ticker": "TSLA",
+      "side": "buy",
+      "amountIn": "10196399611",
+      "minAmountOut": "2593994203",
+      "notionalUsd": 10196.399611
+    }
+  ],
+  "disclaimer": "Testnet demonstration on mirrored prices. Not investment advice. Not available to US persons."
+}
