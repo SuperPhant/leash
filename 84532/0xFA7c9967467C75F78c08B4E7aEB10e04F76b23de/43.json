@@ -1,0 +1,171 @@
+{
+  "schema": "leash.rationale/v1",
+  "chainId": 84532,
+  "vault": "0xFA7c9967467C75F78c08B4E7aEB10e04F76b23de",
+  "epoch": 43,
+  "agent": "0x447406ff8B4f98e4328974e26be1B92606D07f3d",
+  "builderCode": "bc_dm1hqi1l",
+  "createdAt": "2026-12-28T21:38:39.216Z",
+  "profile": {
+    "id": "steady",
+    "name": "Steady Megacaps",
+    "style": "Capital preservation. Hold a diversified core of the six largest US megacaps, prefer lower volatility, trade rarely and only when weights drift or risk rises."
+  },
+  "mandate": {
+    "caps": {
+      "AAPL": "20.0%",
+      "MSFT": "20.0%",
+      "GOOGL": "20.0%",
+      "AMZN": "20.0%",
+      "META": "20.0%",
+      "NVDA": "20.0%"
+    },
+    "minCash": "20.0%",
+    "maxTurnoverPerWindow": "25% per 24h",
+    "maxSlippage": "0.3%",
+    "maxOracleAge": "26.0h",
+    "cooldown": "6h",
+    "expiry": "2027-11-20T20:58:47.000Z"
+  },
+  "market": {
+    "asOf": "2026-12-28T21:37:29.000Z",
+    "source": "Base mainnet Chainlink tokenized-equity feeds (total-return) + Coinbase Tokenized Stocks API",
+    "signals": [
+      {
+        "ticker": "AAPL",
+        "price": 343.7149,
+        "oracleAgeHours": 6.88,
+        "ret1d": -0.00549874439457676,
+        "ret5d": 0.004176089668953997,
+        "ret20d": -0.03150662921705627,
+        "vol20d": 0.2148017113199871,
+        "maxDrawdown20d": -0.07921481511062445,
+        "onchainSupply": 7772.79701975,
+        "supplyChange7d": 0,
+        "multiplier": 1.0005003893019802
+      },
+      {
+        "ticker": "AMZN",
+        "price": 274.4785,
+        "oracleAgeHours": 3,
+        "ret1d": 0.0011706475363624236,
+        "ret5d": 0.016709418726328362,
+        "ret20d": 0.06195821863350681,
+        "vol20d": 0.2500728218023959,
+        "maxDrawdown20d": -0.04914827775096342,
+        "onchainSupply": 8972.50295316,
+        "supplyChange7d": -0.04175787650796281,
+        "multiplier": 1
+      },
+      {
+        "ticker": "GOOGL",
+        "price": 291.311,
+        "oracleAgeHours": 2.99,
+        "ret1d": -0.005642584808816631,
+        "ret5d": 0.0005666905398111766,
+        "ret20d": -0.01367965604294663,
+        "vol20d": 0.31009586894050073,
+        "maxDrawdown20d": -0.12098502874168793,
+        "onchainSupply": 47209.26338693,
+        "supplyChange7d": 0.03969609631423476,
+        "multiplier": 1.00084752998905
+      },
+      {
+        "ticker": "META",
+        "price": 728.8589,
+        "oracleAgeHours": 0.88,
+        "ret1d": -0.009915324061289588,
+        "ret5d": 0.008638408618602877,
+        "ret20d": 0.1477122710921286,
+        "vol20d": 0.363169709835367,
+        "maxDrawdown20d": -0.037353986881823564,
+        "onchainSupply": 10953.90888111,
+        "supplyChange7d": -0.008326034241421976,
+        "multiplier": 1.0007124949496642
+      },
+      {
+        "ticker": "MSFT",
+        "price": 464.456,
+        "oracleAgeHours": 7.04,
+        "ret1d": -0.003191523669449303,
+        "ret5d": 0.009819290249124979,
+        "ret20d": -0.04536534498049949,
+        "vol20d": 0.3741702731478995,
+        "maxDrawdown20d": -0.12757376355909988,
+        "onchainSupply": 2709.85831292,
+        "supplyChange7d": 0,
+        "multiplier": 1.001392837859284
+      },
+      {
+        "ticker": "NVDA",
+        "price": 141.732,
+        "oracleAgeHours": 1.84,
+        "ret1d": 0.0032959463983508464,
+        "ret5d": 0.0049723105386512145,
+        "ret20d": -0.07343640703652743,
+        "vol20d": 0.6701029312289472,
+        "maxDrawdown20d": -0.23507050075371427,
+        "onchainSupply": 114837.15862994,
+        "supplyChange7d": 0.0681704867185482,
+        "multiplier": 1.00125056733618
+      }
+    ]
+  },
+  "decision": {
+    "source": "rules:inverse-vol+momentum",
+    "summary": "Rules-based rebalance toward an inverse-volatility allocation with a steady momentum tilt.",
+    "perAsset": {},
+    "risks": [],
+    "current": {
+      "AAPL": "18.5%",
+      "MSFT": "10.5%",
+      "GOOGL": "11.8%",
+      "AMZN": "17.7%",
+      "META": "14.1%",
+      "NVDA": "5.9%"
+    },
+    "baseline": {
+      "AAPL": "18.3%",
+      "MSFT": "10.4%",
+      "GOOGL": "12.9%",
+      "AMZN": "17.7%",
+      "META": "13.3%",
+      "NVDA": "5.6%"
+    },
+    "proposed": {
+      "AAPL": "18.3%",
+      "MSFT": "10.4%",
+      "GOOGL": "12.9%",
+      "AMZN": "17.7%",
+      "META": "13.3%",
+      "NVDA": "5.6%"
+    },
+    "final": {
+      "AAPL": "18.3%",
+      "MSFT": "10.4%",
+      "GOOGL": "12.9%",
+      "AMZN": "17.7%",
+      "META": "13.3%",
+      "NVDA": "5.6%"
+    },
+    "frozen": []
+  },
+  "leashCorrections": [],
+  "trades": [
+    {
+      "ticker": "META",
+      "side": "sell",
+      "amountIn": "121647204",
+      "minAmountOut": "883976609",
+      "notionalUsd": 886.636519
+    },
+    {
+      "ticker": "GOOGL",
+      "side": "buy",
+      "amountIn": "1106743811",
+      "minAmountOut": "378778502",
+      "notionalUsd": 1106.743811
+    }
+  ],
+  "disclaimer": "Testnet demonstration on mirrored prices. Not investment advice. Not available to US persons."
+}
